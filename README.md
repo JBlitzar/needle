@@ -5,13 +5,26 @@
 
 ## Schematic and PCB
 
+
 [Online viewer](https://designer.ziroeda.com/gh/JBlitzar/needle?rw=0)
 
 Fabrication outputs in [PCB/needle/production](PCB/needle/production)
 
+### Schematic
 
+![Schematic](docs/schematic.png)
 
+### PCB
 
+| F.cu | B.cu |
+| --- | --- |
+| ![](docs/pcb_front.png) | ![](docs/pcb_back.png) |
+
+### 3D renders
+
+| Front | Back |
+| --- | --- |
+| ![](docs/3d_front.png) | ![](docs/3d_back.png) |
 
 
 ## Reproducibility
@@ -51,7 +64,7 @@ make flash
 
 ## Credit
 
-[`ch32fun` submodule](firmware/ch32fun) has it's [license included](firmware/ch32fun/LICENSE)
+[`ch32fun` submodule](https://github.com/cnlohr/ch32fun/) has it's [license included](https://github.com/cnlohr/ch32fun/blob/master/LICENSE)
 
 Reference designs from datasheets in [`docs/datasheets`](docs/datasheets)
 
