@@ -1,7 +1,25 @@
 # needle
 
+<!--hero image-->
+
 
 [Online viewer](https://designer.ziroeda.com/gh/JBlitzar/needle?rw=0) | [iBOM](https://htmlpreview.github.io/?https://github.com/JBlitzar/needle/blob/main/PCB/needle/bom/ibom.html)
+
+A CH572 openhaystack beacon!
+
+Some features:
+ - 3mm thick
+ - Costs $4/pc in bulk. (2.07 components + 0.4 pcb + 1.67 battery)
+ - years of battery life
+ - openhaystack compatible
+ - supports key cycling
+ - `mfg_data[4]` byte patch available [(Mayberry et al., 2021)](https://samteplov.com/uploads/who-tracks-the-trackers/trackers.pdf)
+
+ I have experimented with openhaystack [before](https://github.com/JBlitzar/hairtag). I think of needle as the successor to those experiments. The main problems were that of form factor. A xiao nrf52840 stacked on top of a lipo with a 2mm thick 3d printed shell is bulky, and the xiao is expensive ($10). needle addresses both of these. Price explains itself. I realized that height is often more important than footprint. A thin form factor fits in a pocket, wallet, computer, phone, or even shoe much easier. The ch572 is a $0.4 chip (which is an order of magnitude cheaper than the nrf52840) that still supports ua deep sleep and ble advertising. [ydlbattery](http://ydlbattery.com/), a LiPo OEM, has a variety of form factors available, including incredibly thin and small batteries that still have decent capacity. Finally, I used a [USB PCB edge connector](https://github.com/vasya-zh/PCB-Edge-USB-connector-KiCad-library) to avoid a bulky mechanical assembly and save on height. A 0.6mm thick pcb is both thinner, compatible with the edge connector, and favorable for antenna trace matching.
+
+ The 2450AT18D0100002E is a very nice chip antenna, the BQ25170 battery charger has a minimal passive count and supports low-current charging, and the TPS7A02 LDO supports nA IQ. These choices allow me to fit the PCB footprint into a crisp 11x20mm. The LiPo is 25x32mm.
+
+ so I guess I made this because I thought it'd be cool lol. Also it seems like there's no prior art making ch572 OHS beacons specifically (everyone uses the more common chips like esp32 or nrf)
 
 ## Schematic and PCB
 
@@ -51,6 +69,17 @@ make flash
 # release BOOT
 # after initial bootstrap, you can flash with `make autoflash`
 ```
+
+## BOM
+
+|Value             |URL                                                                           |Quantity|Price (USD)|Notes                                                             |
+|------------------|------------------------------------------------------------------------------|--------|-----------|------------------------------------------------------------------|
+|PCB               |                                                                              |5       |18.9       |ENIG, 0.6mm. 5x MOQ. $0.40/pc amortized                           |
+|LCSC parts        |                                                                              |1       |6.46       |See iBOM. $2.38/pc amortized                                      |
+|JLC shipping to HK|                                                                              |1       |5          |https://www.lcsc.com/help-center/notice/combine-lcsc-jlcpcb-orders|
+|LCSC shipping     |                                                                              |1       |11         |$8 shipping + $3 handling fee                                     |
+|Batteries         |https://ydlbattery.com/products/3-7v-140mah-242530-lithium-polymer-ion-battery|4       |9.08       |MOQ 4                                                             |
+|Battery shipping  |                                                                              |1       |5.24       |                                                                  |
 
 
 

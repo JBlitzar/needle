@@ -1,0 +1,7 @@
+Value,URL,Quantity,Price (USD),Notes
+PCB,,5,18.9,"ENIG, 0.6mm. 5x MOQ. $0.40/pc amortized"
+LCSC parts,,1,6.46,See iBOM. $2.38/pc amortized
+JLC shipping to HK,,1,5,https://www.lcsc.com/help-center/notice/combine-lcsc-jlcpcb-orders
+LCSC shipping,,1,11,$8 shipping + $3 handling fee
+Batteries,https://ydlbattery.com/products/3-7v-140mah-242530-lithium-polymer-ion-battery,4,9.08,MOQ 4
+Battery shipping,,1,5.24,
