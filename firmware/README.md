@@ -34,9 +34,9 @@ make build
 ```
 
 
-1. Hold the BOOT button (solder jumper).
-2. Plug in USB (or press RST while holding BOOT).
-3. Run `make flash` in another terminal, then release BOOT.
+1. Hold the BOOT jumper (JP2) shorted.
+2. Plug in USB (or press RST jumper (JP1) while holding BOOT).
+3. Run `make flash`, then release BOOT.
 
 ### Reflash without BOOT
 

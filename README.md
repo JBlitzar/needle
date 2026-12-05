@@ -49,6 +49,8 @@ Fabrication outputs in [PCB/needle/production](PCB/needle/production)
 
 Make sure to order 0.6mm thick and ENIG.
 
+Wire LiPo BAT+ to the BAT+ pad on the back and LiPo BAT- to the BAT- pad on the back.
+
 Fabrication outputs in [PCB/needle/production](PCB/needle/production)
 
 See [firmware/README.md](firmware/README.md) for flashing instructions. In short:
@@ -63,8 +65,8 @@ brew tap riscv-software-src/riscv
 brew install riscv-tools
 cd firmware/needle
 make build
-# Hold the BOOT button (solder jumper).
-# Plug in USB (or press RST while holding BOOT).
+# Hold the BOOT jumper (JP2) shorted.
+# Plug in USB (or press RST (JP1) jumper while holding BOOT).
 make flash
 # release BOOT
 # after initial bootstrap, you can flash with `make autoflash`
