@@ -1,6 +1,6 @@
 # needle
 
-<!--hero image-->
+![](blend/render1.png)
 
 
 [Online viewer](https://designer.ziroeda.com/gh/JBlitzar/needle?rw=0) | [iBOM](https://htmlpreview.github.io/?https://github.com/JBlitzar/needle/blob/main/PCB/needle/bom/ibom.html)
